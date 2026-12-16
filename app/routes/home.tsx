@@ -76,7 +76,7 @@ export default function Home() {
                   href="https://raulzanardo.github.io/curriculo-flutter/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className={`${linkColor} inline-flex items-center gap-2 text-sm font-medium hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2`}
+                  className={`${linkColor} inline-flex items-center gap-2 text-sm font-medium hover:underline focus-visible:outline-2 focus-visible:outline-offset-2`}
                 >
                   <svg
                     aria-hidden="true"
@@ -98,7 +98,7 @@ export default function Home() {
                   href="https://raulzanardo.github.io/curriculo-react/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className={`${linkColor} inline-flex items-center gap-2 text-sm font-medium hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2`}
+                  className={`${linkColor} inline-flex items-center gap-2 text-sm font-medium hover:underline focus-visible:outline-2 focus-visible:outline-offset-2`}
                 >
                   <svg
                     aria-hidden="true"
@@ -135,7 +135,7 @@ export default function Home() {
             <div className="mt-3 flex flex-wrap gap-x-6 gap-y-3">
               <a
                 href="mailto:raulzanardo@gmail.com"
-                className={`${linkColor} inline-flex w-fit items-center gap-2 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2`}
+                className={`${linkColor} inline-flex w-fit items-center gap-2 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2`}
               >
                 <Mail size={16} />
                 raulzanardo@gmail.com
@@ -144,7 +144,7 @@ export default function Home() {
                 href="https://github.com/raulzanardo"
                 target="_blank"
                 rel="noopener noreferrer"
-                className={`${linkColor} inline-flex w-fit items-center gap-2 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2`}
+                className={`${linkColor} inline-flex w-fit items-center gap-2 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2`}
               >
                 <Github size={16} />
                 github.com/raulzanardo
@@ -153,7 +153,7 @@ export default function Home() {
                 href="https://www.linkedin.com/in/raulzanardo/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className={`${linkColor} inline-flex w-fit items-center gap-2 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2`}
+                className={`${linkColor} inline-flex w-fit items-center gap-2 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2`}
               >
                 <Linkedin size={16} />
                 linkedin.com/in/raulzanardo
