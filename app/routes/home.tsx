@@ -32,110 +32,107 @@ export default function Home() {
       }`}
     >
       <Header isDark={isDark} setIsDark={setIsDark} />
-      <main className="max-w-3xl mx-auto px-5 py-10 sm:py-14">
-        <div className="space-y-8">
-          <section className="flex flex-col items-start gap-5 sm:flex-row sm:items-center sm:justify-between">
-            <div>
+      <main className="max-w-4xl mx-auto px-5 py-10 sm:py-14">
+        <div className="space-y-10">
+          <section className="grid items-center gap-8 sm:grid-cols-[1fr_auto]">
+            <div className="self-center">
+              <p className={`${linkColor} mb-3 text-sm font-semibold`}>
+                Developer · Engineer · Musician
+              </p>
               <h1
                 className={`text-3xl sm:text-4xl font-bold tracking-tight ${textColor}`}
               >
                 Raul Zanardo
               </h1>
-              <p className={`${subtleColor} mt-3 text-lg leading-relaxed`}>
-                Developer, Engineer & Musician — Building digital products with
-                React, Flutter, and playing around with hardware and interactive
-                devices.
+              <p
+                className={`${subtleColor} mt-4 max-w-xl text-lg leading-relaxed`}
+              >
+                Building digital products with React and Flutter, and playing
+                around with hardware and interactive devices.
               </p>
             </div>
             <img
-              src="https://raw.githubusercontent.com/raulzanardo/curriculo-flutter/master/build/web/assets/assets/images/photo.png"
-              alt="Raul Zanardo"
-              className={`h-20 w-20 shrink-0 rounded-full border-4 object-cover shadow-sm sm:h-28 sm:w-28 ${
-                isDark ? "border-white/10" : "border-white"
-              }`}
-              onError={(e: React.SyntheticEvent<HTMLImageElement>) => {
-                e.currentTarget.style.display = "none";
-              }}
+              src="/images/pixel_raul.png"
+              alt="Pixel art portrait of Raul Zanardo"
+              className="mx-auto h-56 w-auto object-contain sm:h-72 [image-rendering:pixelated]"
             />
           </section>
 
-          <section className={`border-t ${sectionBorder} pt-6`}>
-            <h2 className={`text-lg font-bold ${textColor}`}>About</h2>
-            <p className={`${subtleColor} mt-2 leading-relaxed`}>
-              Frontend, Mobile, and Backend Developer with over 5 years of
-              experience creating digital products for web and mobile.
-              Specialist in Flutter, React, and NestJS, with strong focus on
-              UX/UI, performance, and code quality.
-            </p>
-          </section>
+          <div className="grid gap-8 sm:grid-cols-2">
+            <section className={`border-t pt-6 ${sectionBorder}`}>
+              <h2 className={`text-lg font-bold ${textColor}`}>About</h2>
+              <p className={`${subtleColor} mt-3 leading-relaxed`}>
+                Frontend, Mobile, and Backend Developer with over 5 years of
+                experience creating digital products for web and mobile.
+                Specialist in Flutter, React, and NestJS, with strong focus on
+                UX/UI, performance, and code quality.
+              </p>
+            </section>
 
-          <section className={`border-t ${sectionBorder} pt-6`}>
-            <h2 className={`text-lg font-bold ${textColor}`}>Portfolios</h2>
-            <div className="mt-3 flex flex-wrap gap-3">
-              <a
-                href="https://raulzanardo.github.io/curriculo-flutter/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className={`inline-flex items-center rounded-md border px-4 py-2 text-sm font-medium transition-colors hover:bg-black/5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 dark:hover:bg-white/5 ${
-                  isDark ? "border-white/15" : "border-black/15"
-                } ${linkColor}`}
-              >
-                <svg
-                  aria-hidden="true"
-                  viewBox="0 0 24 24"
-                  className="h-5 w-5 shrink-0 text-[#54c5f8] pr-2"
+            <section className={`border-t pt-6 ${sectionBorder}`}>
+              <h2 className={`text-lg font-bold ${textColor}`}>Portfolios</h2>
+              <div className="mt-4 flex flex-col gap-3">
+                <a
+                  href="https://raulzanardo.github.io/curriculo-flutter/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={`${linkColor} inline-flex items-center gap-2 text-sm font-medium hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2`}
                 >
-                  <path
-                    fill="currentColor"
-                    d="M14.4 0 0 14.4l4.8 4.8L24 0h-9.6z"
-                  />
-                  <path
-                    fill="currentColor"
-                    d="m14.4 14.4-4.8 4.8 4.8 4.8H24l-9.6-9.6z"
-                  />
-                </svg>
-                Flutter portfolio
-              </a>
-              <a
-                href="https://raulzanardo.github.io/curriculo-react/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className={`inline-flex items-center rounded-md border px-4 py-2 text-sm font-medium transition-colors hover:bg-black/5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 dark:hover:bg-white/5 ${
-                  isDark ? "border-white/15" : "border-black/15"
-                } ${linkColor}`}
-              >
-                <svg
-                  aria-hidden="true"
-                  viewBox="0 0 24 24"
-                  className="h-5 w-5 shrink-0 text-[#61dafb] pr-2"
+                  <svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    className="h-5 w-5 shrink-0 text-[#54c5f8] pr-2"
+                  >
+                    <path
+                      fill="currentColor"
+                      d="M14.4 0 0 14.4l4.8 4.8L24 0h-9.6z"
+                    />
+                    <path
+                      fill="currentColor"
+                      d="m14.4 14.4-4.8 4.8 4.8 4.8H24l-9.6-9.6z"
+                    />
+                  </svg>
+                  Flutter portfolio
+                </a>
+                <a
+                  href="https://raulzanardo.github.io/curriculo-react/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={`${linkColor} inline-flex items-center gap-2 text-sm font-medium hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2`}
                 >
-                  <g fill="none" stroke="currentColor" strokeWidth="1.5">
-                    <ellipse cx="12" cy="12" rx="10" ry="3.8" />
-                    <ellipse
-                      cx="12"
-                      cy="12"
-                      rx="10"
-                      ry="3.8"
-                      transform="rotate(60 12 12)"
-                    />
-                    <ellipse
-                      cx="12"
-                      cy="12"
-                      rx="10"
-                      ry="3.8"
-                      transform="rotate(120 12 12)"
-                    />
-                  </g>
-                  <circle cx="12" cy="12" r="1.6" fill="currentColor" />
-                </svg>
-                React portfolio
-              </a>
-            </div>
-          </section>
+                  <svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    className="h-5 w-5 shrink-0 text-[#61dafb] pr-2"
+                  >
+                    <g fill="none" stroke="currentColor" strokeWidth="1.5">
+                      <ellipse cx="12" cy="12" rx="10" ry="3.8" />
+                      <ellipse
+                        cx="12"
+                        cy="12"
+                        rx="10"
+                        ry="3.8"
+                        transform="rotate(60 12 12)"
+                      />
+                      <ellipse
+                        cx="12"
+                        cy="12"
+                        rx="10"
+                        ry="3.8"
+                        transform="rotate(120 12 12)"
+                      />
+                    </g>
+                    <circle cx="12" cy="12" r="1.6" fill="currentColor" />
+                  </svg>
+                  React portfolio
+                </a>
+              </div>
+            </section>
+          </div>
 
-          <section className={`border-t ${sectionBorder} pt-6`}>
+          <section className={`border-t pt-6 ${sectionBorder}`}>
             <h2 className={`text-lg font-bold ${textColor}`}>Contact</h2>
-            <div className="mt-3 flex flex-col gap-3">
+            <div className="mt-3 flex flex-wrap gap-x-6 gap-y-3">
               <a
                 href="mailto:raulzanardo@gmail.com"
                 className={`${linkColor} inline-flex w-fit items-center gap-2 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2`}
